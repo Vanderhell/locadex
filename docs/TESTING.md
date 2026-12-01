@@ -34,7 +34,7 @@ checked after push.
 
 ## Current local results
 
-Executed on 2026-11-28 against the namespaced tree with strict warnings:
+Executed on 2026-11-28 with strict warnings:
 
 | Toolchain/configuration | Result |
 |---|---|
@@ -46,15 +46,13 @@ Executed on 2026-11-28 against the namespaced tree with strict warnings:
 | ClangCL 19.1.5 Release | PASS, 9/9 |
 | Linux GCC/Clang, ASan and UBSan on this revision | Pending remote CI |
 
-Earlier CI run `42978119057` passed eight jobs for the pre-productization
-revision. It is historical and does not substitute for the current commit's
-workflow.
+The table records local runs. It does not report a current remote workflow
+result.
 
 ## ESP32-S3
 
-Historical ESP32-S3 firmware called all five pre-namespace functions, checked
-independent expected values and emitted `LOCADEX_ALL5_PASS`. The normalized
-implementation comparison found that namespacing changed no algorithm body.
-No new current-revision firmware was flashed or executed. Current hardware
-status is **HW NOT VERIFIED**. Historical cycle and size measurements are
-summarized in [PERFORMANCE.md](PERFORMANCE.md).
+Previously validated ESP32-S3 firmware called all five APIs, checked
+independent expected values and emitted `LOCADEX_ALL5_PASS`. No firmware was
+executed for the current revision, so current hardware status is **HW NOT
+VERIFIED**. Earlier cycle and size measurements are summarized in
+[PERFORMANCE.md](PERFORMANCE.md).

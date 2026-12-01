@@ -2,7 +2,7 @@
 
 ## Historical ESP32-S3 measurements
 
-The figures below are from the pre-namespace implementation on ESP32-S3 v0.2
+The figures below are from an earlier ESP32-S3 v0.2 build
 at 240 MHz, Arduino ESP32 core 3.3.10, Ozobot DRVKit profile. The benchmark
 made 20,000 successful calls with varying inputs. Cycle values are integer
 averages for that run and include loop and call overhead; they are not
@@ -16,10 +16,8 @@ isolated function costs, medians, portable guarantees or WCET bounds.
 | `locadex_voxel_index_3d_u32` | 154 |
 | `locadex_voxel_coords_3d_u32` | 409 |
 
-The source migration changed public identifiers and paths only. A normalized
-comparison found the five implementation bodies unchanged. These timings
-therefore remain useful historical measurements, but were not remeasured on
-the current revision.
+These are historical measurements and were not remeasured on the current
+revision.
 
 ## Flash and RAM
 

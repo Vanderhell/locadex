@@ -20,11 +20,9 @@ does not imply exhaustive enumeration of the full integer domains.
 
 ## Findings
 
-- Confirmed production algorithm defects: **0**. No production implementation
-  changed in this namespace/build migration.
-- The previous `assert`-dependent test issue was corrected before this
-  migration; the two assertion-based test sources undefine `NDEBUG`, and the
-  audit test uses explicit `CHECK` conditions.
+- Confirmed production algorithm defects: **0**.
+- The two assertion-based test sources undefine `NDEBUG`, and the audit test
+  uses explicit `CHECK` conditions.
 - Non-CMake test files in the checkout referenced other spatial or signal
   primitives, not Locadex implementations. Their exact content and referenced
   symbols were hash-archived internally for ownership reconciliation; they
@@ -32,17 +30,12 @@ does not imply exhaustive enumeration of the full integer domains.
 - `RISK`: seeded tests and finite-precision `atan2` references are not proofs
   across every possible input. No stronger global accuracy bound is claimed.
 
-The migration changed public names and paths only. A normalized exact text
-comparison against the original source files verified all five implementation
-bodies unchanged.
-
 ## Hardware evidence
 
-A historical ESP32-S3 firmware called all five pre-namespace APIs, checked
-independent expected values and emitted `LOCADEX_ALL5_PASS`. Since the
-implementation bodies are unchanged, this remains historical evidence; no
-new firmware was flashed or executed for this revision. Historical timings
-and linker-map data are in [PERFORMANCE.md](PERFORMANCE.md).
+A previously validated ESP32-S3 firmware called all five APIs, checked
+independent expected values and emitted `LOCADEX_ALL5_PASS`. This is historical
+hardware evidence; no new firmware was executed for the current revision.
+Recorded timings and linker-map data are in [PERFORMANCE.md](PERFORMANCE.md).
 
 Current revision target execution is **NOT VERIFIED**. The 100,000-case host
 tests are not full-domain enumeration, and sampled cycle measurements do not
