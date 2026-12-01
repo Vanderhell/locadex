@@ -24,9 +24,8 @@ does not imply exhaustive enumeration of the full integer domains.
 - The two assertion-based test sources undefine `NDEBUG`, and the audit test
   uses explicit `CHECK` conditions.
 - Non-CMake test files in the checkout referenced other spatial or signal
-  primitives, not Locadex implementations. Their exact content and referenced
-  symbols were hash-archived internally for ownership reconciliation; they
-  are not presented as Locadex API coverage.
+primitives, not Locadex implementations, and are not presented as Locadex API
+coverage.
 - `RISK`: seeded tests and finite-precision `atan2` references are not proofs
   across every possible input. No stronger global accuracy bound is claimed.
 
