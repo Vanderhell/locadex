@@ -36,7 +36,6 @@ Header: [`grid_direction8_i32.h`](../include/locadex/spatial/grid_direction8_i32
 bool locadex_grid_direction8_i32(int32_t dx, int32_t dy, uint8_t *out);
 ```
 
-**Direct tests:** [`test_api_audit.c`](../tests/test_api_audit.c)
 
 ### locadex_morton3_decode_u32
 
@@ -51,7 +50,6 @@ bool locadex_morton3_decode_u32(uint32_t code, uint32_t *x, uint32_t *y,
                            uint32_t *z);
 ```
 
-**Direct tests:** [`test_api_audit.c`](../tests/test_api_audit.c), [`test_morton.c`](../tests/test_morton.c)
 
 ### locadex_morton3_encode_u32
 
@@ -66,7 +64,6 @@ bool locadex_morton3_encode_u32(uint32_t x, uint32_t y, uint32_t z,
                            uint32_t *code);
 ```
 
-**Direct tests:** [`test_api_audit.c`](../tests/test_api_audit.c), [`test_morton.c`](../tests/test_morton.c)
 
 ### locadex_voxel_coords_3d_u32
 
@@ -82,7 +79,6 @@ bool locadex_voxel_coords_3d_u32(uint32_t width, uint32_t height, uint32_t depth
                            uint32_t *z);
 ```
 
-**Direct tests:** [`test_api_audit.c`](../tests/test_api_audit.c), [`test_voxel.c`](../tests/test_voxel.c)
 
 ### locadex_voxel_index_3d_u32
 
@@ -97,5 +93,3 @@ bool locadex_voxel_index_3d_u32(uint32_t width, uint32_t height, uint32_t depth,
                            uint32_t x, uint32_t y, uint32_t z,
                            uint32_t *index);
 ```
-
-**Direct tests:** [`test_api_audit.c`](../tests/test_api_audit.c), [`test_voxel.c`](../tests/test_voxel.c)

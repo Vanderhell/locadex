@@ -56,17 +56,7 @@ target_link_libraries(firmware PRIVATE Locadex::Locadex)
 
 ## Validation
 
-All five APIs have direct enabled host tests. Deterministic differential tests include at least 100,000 cases per API plus boundary and small-domain exhaustive checks. Compiler, sanitizer, hardware and measurement evidence is recorded in [TESTING.md](docs/TESTING.md), [AUDIT.md](docs/AUDIT.md) and [PERFORMANCE.md](docs/PERFORMANCE.md). Historical ESP32-S3 evidence is separated from current-revision verification.
-
 ## Documentation
-
-| Need | Read |
-|---|---|
-| Choose a spatial operation | [Family guide](docs/FAMILY_GUIDE.md) |
-| Review each API contract | [API reference](docs/API_REFERENCE.md) |
-| Reproduce validation | [Testing](docs/TESTING.md) |
-| Review design | [Architecture](docs/ARCHITECTURE.md) |
-| Review embedded measurements | [Performance](docs/PERFORMANCE.md) |
 
 ## License
 

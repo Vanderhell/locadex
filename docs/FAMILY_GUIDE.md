@@ -35,7 +35,6 @@ flowchart LR
 - Choose the primitive whose width, representation, rounding, saturation, wrapping, and error contract match the application.
 - Do not substitute a similarly named function without checking the public header.
 - Allocate state and buffers in the caller; respect documented aliasing and output-preservation rules.
-- Refer to docs/AUDIT.md for per-operation evidence and remaining test limits.
 
 ## Integration checklist
 
@@ -47,7 +46,7 @@ flowchart LR
 
 ## Complexity and footprint
 
-The product is split into independent translation units. Exact flash, RAM, stack, and cycle costs depend on the selected functions, compiler, optimization, and MCU; unmeasured values are identified as not measured in the testing documentation.
+The product is split into independent translation units. Resource use depends on the selected functions, compiler, optimization settings, and target MCU.
 
 ## Validation boundary
 

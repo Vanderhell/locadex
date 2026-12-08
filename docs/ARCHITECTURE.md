@@ -13,4 +13,4 @@ disabled by default for consumers and use unique Locadex-specific options.
 
 Public contracts specify valid coordinate/code ranges, output preservation,
 pointer aliasing and error returns. The validation status and measured limits
-are recorded in [TESTING.md](TESTING.md) and [PERFORMANCE.md](PERFORMANCE.md).
+Build and test commands are documented in [TESTING.md](TESTING.md).
