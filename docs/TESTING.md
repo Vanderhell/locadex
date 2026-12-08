@@ -22,3 +22,7 @@ On 2026-12-08, GCC 16.1.0, Clang 22.1.8 using the Windows GNU target, and MSVC 1
 
 - Direct API call scan: 5/5 public callable functions are called from test source compiled into a CTest-registered executable. This records direct call coverage; it is not branch or exhaustive correctness coverage.
 - Sanitizers: MSYS2 Clang 22.1.7, Debug, `-fsanitize=address,undefined` ? configure, build and all registered CTest tests passed.
+
+## ESP32-S3 validation — 2026-12-08
+
+The dedicated ESP-IDF harness ran on ESP32-S3 revision v0.2 at 240 MHz with ESP-IDF 5.5.1 and Xtensa GCC 14.2.0. It printed `LOCADEX independent audit tests: 5/5 public APIs, deterministic differential PASS` followed by `LOCADEX_HW_ALL_PASS|passed=3/3|first_failed=0`. The three runner entries include the combined public API audit and focused Morton and voxel tests. This is target execution evidence for those tests, not exhaustive coverage of the full input domain. The application was written only at offset `0x10000`; the bootloader, partition table and NVS were not written.

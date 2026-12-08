@@ -6,3 +6,4 @@ build-*/
 *.map
 *.gcda
 *.gcno
+tests/hardware_esp32s3/sdkconfig
